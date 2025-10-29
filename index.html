@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="">
+    <header></header>
+    <nav>
+      <ul>
+        <li class="active page">Home</li>
+        <li class="page">News</li>
+        <h1>LATEST NEWS</h1>
+          <div class="archive">
+            <article class="article">
+              <img id="header-img" alt="main article" src="imgs\ABC.jpeg"/>
+              <h2>
+                <a id="header-article"></a>
+              </h2>
+              <p id="header-desc">No Article Description.</p>
+            </article>
+            <article class="article">
+              <img
+                id="article-img-1"
+                src="https://images.pexels.com/photos/416160/pexels-photo-416160.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&dpr=2"
+                alt="main article"
+              />
+              <h3>
+                <a id="article-link-1">No Article Title</a>
+              </h3>
+              <p id="article-desc-1">No Article Description.</p>
+
+
+              <img
+                id="article-img-2"
+                src="https://images.pexels.com/photos/416160/pexels-photo-416160.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&dpr=2"
+                alt="main article"
+              />
+              <h3>
+                <a id="article-link-2">No Article Title</a>
+              </h3>
+              <p id="article-desc-2">No Article Description.</p>
+
+              
+              <img
+                id="article-img-3"
+                src="https://images.pexels.com/photos/416160/pexels-photo-416160.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&dpr=2"
+                alt="main article"
+              />
+              <h3>
+                <a id="article-link-3">No Article Title</a>
+              </h3>
+              <p id="article-desc-3">No Article Description.</p>
+            </article>
+            <!-- 5 day forecast -->
+
+             <div class="flex-col">
+                    <span id="curent" class="col-head">
+                      <img id="weatherIcon1" class="weatherIcon" src="imgs\snowy.jpg" />
+                      <span class="temp-data">
+                        <p class = "temp-textbox">curent tempiture </p>
+                      </span>
+                      <span class="wind-speed">
+                        <p class="wind-textbox">the wind speed is </p>
+
+                      </span>
+                      <span class="humidity">
+                        <p class="humidity-textbox">curent humidity </p>
+                      </span>
+                      <span class="wind-chill">
+                      <span class ="wether">
+                        <p class="wether-textbox">the wether is </p>
+                      </span>
+
+                      </span>
+                    </span>
+                  </div>
+
+            <div class="article-five-day">
+              <article id="forecastContainer">
+                <h2 id="forecastTitle">5 Day Forecast</h2>
+                <h3 id="city"></h3>
+                <div class="flex">
+                  <div class="flex-col">
+                    <span id="dayTitle1" class="col-head"></span>
+                    <img id="weatherIcon1" class="weatherIcon" src="imgs\snowy.jpg" />
+                    <span class="temp-data">
+                      <span id="data1"></span>
+                      <span>20°F</span>
+                    </span>
+                  </div>
+                  <div class="flex-col">
+                    <span id="dayTitle2" class="col-head"></span>
+                    <img id="weatherIcon2" class="weatherIcon"  src="imgs\thunderStorms.jpg"/>
+                    <div class="temp-data">
+                      <span id="data2"></span>
+                      <span>40°F</span>
+                    </div>
+                  </div>
+                  <div class="flex-col">
+                    <span id="dayTitle3" class="col-head"></span>
+                    <img id="weatherIcon3" class="weatherIcon" src="imgs\Windy.jpg" />
+                    <div class="temp-data">
+                      <span id="data3"></span>
+                      <span>35°F</span>
+                    </div>
+                  </div>
+                  <div class="flex-col">
+                    <span id="dayTitle4" class="col-head"></span>
+                    <img id="weatherIcon4" class="weatherIcon" src="imgs\partlyCloudy.jpg" />
+                    <div class="temp-data">
+                      <span id="data4"></span>
+                      <span>93°F</span>
+                    </div>
+                  </div>
+                  <div class="flex-col">
+                    <span id="dayTitle5" class="col-head"></span>
+                    <img id="weatherIcon5" class="weatherIcon" src="imgs\Sunny.jpg"/>
+                    <div class="temp-data">
+                      <span id="data5"></span>
+                      <span>-1°F</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr />
+    <footer> <p>
+            &copy; 2025| samuel mecham | <a href="#">Tooele Technical College</a>
+            <br>
+            last updated: 8/22/2025     </p></footer>
+    <script src="weather-header.js"></script>
+  </body>
+</html>
